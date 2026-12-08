@@ -1,22 +1,18 @@
 <div align="center">
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,50:6DB3F2,100:2EA043&height=160&section=header&text=Sanskar%20Man%20Pradhan&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Sanskar Man Pradhan" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=40&pause=100000&color=2E9EF7&center=true&vCenter=true&width=600&height=70&lines=Sanskar+Man+Pradhan" alt="Sanskar Man Pradhan" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1400&color=2E9EF7&center=true&vCenter=true&width=560&lines=Content+Writer;Content+Handler;Static+Web+Designer" alt="Roles" />
 
 <p>
-  <b>Content Writer</b> &nbsp;·&nbsp; <b>Content Handler</b> &nbsp;·&nbsp; <b>Static Web Designer</b>
+  <a href="https://sanskar-manpradhan.com.np/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-2E9EF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sanskar-pradhan-246622282/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pradhansanskar86@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/-Lalitpur%2C%20Nepal%20%F0%9F%87%B3%F0%9F%87%B5-0D1117?style=flat-square&labelColor=0D1117&color=2E9EF7" alt="Location" />
-  <img src="https://img.shields.io/badge/-Open%20to%20collaborate-0D1117?style=flat-square&labelColor=0D1117&color=2EA043" alt="Open to collaborate" />
-</p>
-
-<p>
-  <a href="https://sanskar-manpradhan.com.np/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-2E9EF7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sanskar-pradhan-246622282/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:pradhansanskar86@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Lalitpur%2C%20Nepal-0D1117?style=flat-square&logo=googlemaps&logoColor=2E9EF7" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20to%20collaborate-0D1117?style=flat-square&logo=handshake&logoColor=2EA043" alt="Open to collaborate" />
 </p>
 
 </div>
