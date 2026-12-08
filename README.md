@@ -1,160 +1,109 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2E9EF7&height=200&section=header&text=Hey%2C%20I'm%20Sanskar!&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Word%20wrangler%20%E2%80%A2%20Content%20handler%20%E2%80%A2%20Web%20designer&descAlignY=58&animation=fadeIn" alt="Header" />
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=560&lines=Content+Writer+%E2%9C%8D%EF%B8%8F;Content+Handler+%F0%9F%97%82%EF%B8%8F;Static+Web+Designer+%F0%9F%8E%A8;Turning+chai+into+clean+layouts+%E2%98%95" alt="What I do" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=40&pause=100000&color=2E9EF7&center=true&vCenter=true&width=600&height=70&lines=Sanskar+Man+Pradhan" alt="Sanskar Man Pradhan" />
 
-#### 📍 Lalitpur, Nepal 🇳🇵 &nbsp;•&nbsp; ✍️ writer on the inside, 🎨 designer on the outside
+<p>
+  <b>Content Writer</b> &nbsp;·&nbsp; <b>Content Handler</b> &nbsp;·&nbsp; <b>Static Web Designer</b>
+</p>
 
-<a href="https://sanskar-manpradhan.com.np/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-Visit-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/sanskar-pradhan-246622282/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:pradhansanskar86@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<p>
+  <img src="https://img.shields.io/badge/-Lalitpur%2C%20Nepal%20%F0%9F%87%B3%F0%9F%87%B5-0D1117?style=flat-square&labelColor=0D1117&color=2E9EF7" alt="Location" />
+  <img src="https://img.shields.io/badge/-Open%20to%20collaborate-0D1117?style=flat-square&labelColor=0D1117&color=2EA043" alt="Open to collaborate" />
+</p>
+
+<p>
+  <a href="https://sanskar-manpradhan.com.np/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-2E9EF7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sanskar-pradhan-246622282/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pradhansanskar86@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 </div>
 
+<br/>
+
 ---
 
-<div align="center">
+## About
 
-### 🎲 Pick a lane, any lane
+I design clean, hand-built web pages and craft content that reads well and ranks well. Currently pursuing a **BCA**, learning **React**, and sharpening my frontend skills through hands-on projects.
+
+<br/>
+
+---
+
+## What I do
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td width="33%" valign="top">
 
-#### ✍️ Words
-I write and manage website content that reads well and — bonus — ranks well.
-
-</td>
-<td align="center" width="33%">
-
-#### 🗂️ Websites
-WordPress, WooCommerce, and the behind-the-scenes work that keeps sites alive.
+**✍️ Content**
+Writing and managing website content — clear, on-brand, and search-friendly.
 
 </td>
-<td align="center" width="33%">
+<td width="33%" valign="top">
 
-#### 🎨 Pixels
-Clean, hand-built pages with HTML, CSS, and a sprinkle of JavaScript magic.
+**🗂️ CMS**
+Building and maintaining sites on WordPress and WooCommerce.
+
+</td>
+<td width="33%" valign="top">
+
+**🎨 Frontend**
+Static pages with HTML, CSS, and just enough JavaScript to feel alive.
 
 </td>
 </tr>
 </table>
 
-</div>
+<br/>
 
 ---
 
-<div align="center">
+## Stack
 
-### 🚧 Currently under construction
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,ps,react&theme=dark" alt="Tech stack" />
+</p>
 
-<table>
-<tr>
-<td align="center" width="25%">
-
-🎓
-**BCA**
-in progress
-
-</td>
-<td align="center" width="25%">
-
-⚛️
-**React**
-learning
-
-</td>
-<td align="center" width="25%">
-
-🚀
-**Frontend**
-leveling up
-
-</td>
-<td align="center" width="25%">
-
-☕
-**Chai**
-> coffee
-
-</td>
-</tr>
-</table>
-
-</div>
+<br/>
 
 ---
 
-<div align="center">
-
-### 🧰 The toolbox
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/PHP%20(basic)-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-<br />
-<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-<img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
-<img src="https://img.shields.io/badge/Learning-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="Learning React" />
-
-</div>
-
----
+## GitHub
 
 <div align="center">
-
-### 🐍 A snake eating my contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanskarpra07/Sanskarpra07/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sanskarpra07/Sanskarpra07/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Sanskarpra07/Sanskarpra07/output/github-snake.svg" alt="Contribution snake" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-### 📊 GitHub at a glance
 
 <a href="https://github.com/Sanskarpra07" target="_blank" rel="noopener noreferrer">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Sanskarpra07&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="Sanskar's GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Sanskarpra07&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub stats" />
 </a>
 <a href="https://github.com/Sanskarpra07" target="_blank" rel="noopener noreferrer">
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sanskarpra07&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sanskarpra07&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
 </a>
 
-<br />
+<br/>
 
-<a href="https://github.com/Sanskarpra07" target="_blank" rel="noopener noreferrer"><img src="https://streak-stats.demolab.com?user=Sanskarpra07&theme=tokyonight&hide_border=true" alt="GitHub streak" /></a>
-
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=Sanskarpra07&style=for-the-badge&color=2E9EF7" alt="Profile views" />
-<img src="https://img.shields.io/badge/Status-Probably%20drinking%20chai-2EA043?style=for-the-badge" alt="Status" />
+<a href="https://github.com/Sanskarpra07" target="_blank" rel="noopener noreferrer">
+  <img src="https://streak-stats.demolab.com?user=Sanskarpra07&theme=tokyonight&hide_border=true" alt="Streak" />
+</a>
 
 </div>
+
+<br/>
 
 ---
 
 <div align="center">
 
-### 💌 Let's cook something up
+### Let's build something.
 
-Got an idea, a project, or just a good conversation? I'm all ears. 👂
+<a href="mailto:pradhansanskar86@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://sanskar-manpradhan.com.np/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/View%20portfolio-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
-<a href="mailto:pradhansanskar86@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Send%20me%20an%20email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-<a href="https://sanskar-manpradhan.com.np/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/See%20my%20work-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<br/><br/>
 
-<br /><br />
-
-<sub>Thanks for scrolling all the way down ✨ — now go make something today.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2E9EF7&height=120&section=footer" alt="Footer" />
+<img src="https://komarev.com/ghpvc/?username=Sanskarpra07&style=flat-square&color=2E9EF7&label=Profile+views" alt="Profile views" />
 
 </div>
