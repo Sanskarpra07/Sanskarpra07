@@ -1,16 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171613,50:39494B,100:562624&height=190&section=header&text=Sanskar%20Man%20Pradhan&fontSize=44&fontColor=E8E4D9&fontAlignY=38&desc=Clear%20words%2C%20considered%20pages.&descAlignY=60&descSize=16&animation=fadeIn" alt="Sanskar Man Pradhan — clear words, considered pages" />
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1600&color=BACAC8&center=true&vCenter=true&width=620&lines=Content+writer;Content+handler;Static+web+designer;BCA+student+%C2%B7+React+learner" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1600&color=39494B&center=true&vCenter=true&width=620&lines=Content+writer;Content+handler;Static+web+designer;BCA+student+%C2%B7+React+learner" />
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1600&color=BACAC8&center=true&vCenter=true&width=620&lines=Content+writer;Content+handler;Static+web+designer;BCA+student+%C2%B7+React+learner" alt="Content writer · Content handler · Static web designer" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Sanskar Man Pradhan — Clear words, considered pages." />
 </picture>
 
-<sub>VOL. 01 &nbsp;·&nbsp; LALITPUR, NEPAL &nbsp;·&nbsp; UTC+5:45</sub>
-
 <br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/roles-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/roles-light.svg" />
+  <img src="./assets/roles-dark.svg" width="620" alt="Content writer · Content handler · Static web designer · BCA student · React learner" />
+</picture>
+
+<br/>
 
 <a href="https://www.sanskarmanpradhan.com.np/"><img src="https://img.shields.io/badge/Portfolio-171613?style=for-the-badge&logo=googlechrome&logoColor=BACAC8" alt="Portfolio" /></a> <a href="https://www.sanskarmanpradhan.com.np/assets/Sanskar-Man-Pradhan-CV.pdf"><img src="https://img.shields.io/badge/CV-39494B?style=for-the-badge&logo=readdotcv&logoColor=E8E4D9" alt="Download CV" /></a> <a href="https://www.linkedin.com/in/sanskar-pradhan-246622282/"><img src="https://img.shields.io/badge/LinkedIn-171613?style=for-the-badge&logo=linkedin&logoColor=BACAC8" alt="LinkedIn" /></a> <a href="mailto:pradhansanskar86@gmail.com"><img src="https://img.shields.io/badge/Email-562624?style=for-the-badge&logo=gmail&logoColor=E8E4D9" alt="Email" /></a>
 
@@ -22,7 +26,11 @@
 
 <sub><b>IN THIS ISSUE</b> — <a href="#the-work">The work</a> · <a href="#what-i-do">What I do</a> · <a href="#the-toolkit">The toolkit</a> · <a href="#by-the-numbers">By the numbers</a> · <a href="#currently">Currently</a> · <a href="#say-hello">Say hello</a></sub>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
 ## The work
 
@@ -55,7 +63,11 @@ A mobile-first clothing storefront with product grids, category sections, and ca
 </tr>
 </table>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
 ## What I do
 
@@ -65,7 +77,11 @@ A mobile-first clothing storefront with product grids, category sections, and ca
 |:--|:--|:--|
 | Clear website copy, blog posts, and brand content shaped around what the reader needs to know — and what the business needs to say. | Organizing, updating, and managing website content so it stays accurate, consistent, and easy to publish, especially for teams working at scale. | Fast, considered static pages with HTML, CSS, and JavaScript — good for portfolios, landing pages, and content-focused sites. |
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
 ## The toolkit
 
@@ -75,7 +91,11 @@ A mobile-first clothing storefront with product grids, category sections, and ca
 
 <sub><b>CURRENTLY LEARNING</b> — React · design systems · SEO writing</sub>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
 ## By the numbers
 
@@ -99,7 +119,11 @@ A mobile-first clothing storefront with product grids, category sections, and ca
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
 ## Currently
 
@@ -110,11 +134,15 @@ A mobile-first clothing storefront with product grids, category sections, and ca
 **Learning** — React, design systems, SEO writing  
 **Building** — small static sites, one considered page at a time
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
+</picture>
 
 ## Say hello
 
-<sub>06 — OPEN FOR SELECT PROJECTS · I READ AND ANSWER EVERY MESSAGE MYSELF</sub>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/status-dot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/status-dot-light.svg" /><img src="./assets/status-dot-dark.svg" width="10" height="10" align="absmiddle" alt="" /></picture> &nbsp;06 — OPEN FOR SELECT PROJECTS · I READ AND ANSWER EVERY MESSAGE MYSELF</sub>
 
 [Email](mailto:pradhansanskar86@gmail.com) &nbsp;·&nbsp; [Portfolio](https://www.sanskarmanpradhan.com.np/) &nbsp;·&nbsp; [Journal](https://www.sanskarmanpradhan.com.np/blog/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/sanskar-pradhan-246622282/)
 
@@ -122,7 +150,7 @@ A mobile-first clothing storefront with product grids, category sections, and ca
 
 <sub><b>FILED UNDER</b> — content writing · content handling · static web design · React · Lalitpur, Nepal</sub>
 
-<sub><b>COLOPHON</b> — Set in system sans, with a little Inter up top. Built with Markdown, a little HTML, and a lot of restraint. Vol. 01, December 2026.</sub>
+<sub><b>COLOPHON</b> — Set in system serif and sans. Built with Markdown, handcrafted animated SVGs, and a lot of restraint. Vol. 01, December 2026.</sub>
 
 <div align="center">
 
@@ -130,8 +158,12 @@ A mobile-first clothing storefront with product grids, category sections, and ca
 
 <img src="https://komarev.com/ghpvc/?username=Sanskarpra07&style=flat-square&color=39494B&label=PROFILE+VIEWS" alt="Profile views" />
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171613,50:39494B,100:562624&height=120&section=footer" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-dark.svg" width="100%" alt="End of Vol. 01 — Sanskar Man Pradhan" />
+</picture>
 
 </div>

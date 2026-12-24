@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 40" width="620" height="40" role="img" aria-label="Content writer · Content handler · Static web designer · BCA student · React learner">
+  <defs>
+    <style>
+      .role {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+        font-size: 16.5px;
+        font-weight: 400;
+        letter-spacing: 0.08em;
+        fill: #39494B;
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      .r1 { animation: cycle 14s cubic-bezier(0.22, 1, 0.36, 1) 0s infinite; }
+      .r2 { animation: cycle 14s cubic-bezier(0.22, 1, 0.36, 1) 3.5s infinite; }
+      .r3 { animation: cycle 14s cubic-bezier(0.22, 1, 0.36, 1) 7s infinite; }
+      .r4 { animation: cycle 14s cubic-bezier(0.22, 1, 0.36, 1) 10.5s infinite; }
+
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(8px); }
+        5% { opacity: 1; transform: translateY(0); }
+        21% { opacity: 1; transform: translateY(0); }
+        26% { opacity: 0; transform: translateY(-8px); }
+        100% { opacity: 0; transform: translateY(-8px); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .r1 { opacity: 1 !important; transform: none !important; animation: none !important; }
+        .r2, .r3, .r4 { opacity: 0 !important; animation: none !important; }
+      }
+    </style>
+  </defs>
+  <text class="role r1" x="310" y="26" text-anchor="middle">Content writer</text>
+  <text class="role r2" x="310" y="26" text-anchor="middle">Content handler</text>
+  <text class="role r3" x="310" y="26" text-anchor="middle">Static web designer</text>
+  <text class="role r4" x="310" y="26" text-anchor="middle">BCA student  ·  React learner</text>
+</svg>
